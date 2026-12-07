@@ -1,2 +1,6 @@
 pandas
 openpyxl
+scipy
+statsmodels
+matplotlib
+jupyterlab
